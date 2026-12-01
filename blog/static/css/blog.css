@@ -1,0 +1,32 @@
+.page-header {
+    background-color: #C25100;
+    margin-top: 0;
+    padding: 20px 20px 20px 40px;
+}
+
+.page-header h1,
+.page-header h1 a {
+    color: #ffffff;
+    font-size: 36px;
+    text-decoration: none;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Lobster', cursive;
+}
+
+.date {
+    color: #828282;
+}
+
+.post {
+    margin-bottom: 70px;
+}
+
+.post h2 a {
+    color: #000000;
+}
+
+.post > .date {
+    float: right;
+}
